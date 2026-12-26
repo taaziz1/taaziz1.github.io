@@ -162,7 +162,7 @@
     al_folio_min: "1.0.0"
     al_folio_max: "1.x"
   status: bundled
-  demo_path: /publications/
+  demo_path: /research/
   maintainer_contact: https://github.com/al-org-dev
   notes: Bibliography rendering and publication runtime behavior.
 

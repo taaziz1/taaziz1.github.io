@@ -3,7 +3,7 @@ const { preparePage, stabilizeVisuals } = require("./helpers");
 
 test("publications Abs toggle opens and closes", async ({ page }) => {
   await preparePage(page, "light");
-  await page.goto("/al-folio/publications/", { waitUntil: "networkidle" });
+  await page.goto("/al-folio/research/", { waitUntil: "networkidle" });
   await stabilizeVisuals(page);
 
   const absButton = page.getByRole("button", { name: "Abs" }).first();
@@ -19,7 +19,7 @@ test("publications Abs toggle opens and closes", async ({ page }) => {
 
 test("publication popover works without bootstrap compat runtime", async ({ page }) => {
   await preparePage(page, "light");
-  await page.goto("/al-folio/publications/", { waitUntil: "networkidle" });
+  await page.goto("/al-folio/research/", { waitUntil: "networkidle" });
   await stabilizeVisuals(page);
 
   const popoverTrigger = page.locator('[data-toggle="popover"]').first();
