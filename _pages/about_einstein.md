@@ -1,1 +1,1 @@
-I'm a recent BSCS graduate from San Jose State University and a prospective master's student for Fall 2027. I'm interested in the intersection of **machine learning and social good**, focused on real-world applications.
+I'm a recent BSCS graduate from San Jose State University and a prospective master's student for Fall 2027. I'm interested in the intersection of **machine learning and social impact**, with a focus on real-world applications.
