@@ -2,7 +2,7 @@
 layout: page
 permalink: /research/
 title: research
-description: past papers in reverse chronological order.
+description: past papers in reverse chronological order
 nav: true
 nav_order: 2
 ---
