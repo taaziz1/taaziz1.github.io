@@ -8,8 +8,7 @@ importance: 1
 
 **PharmaFinder** is a full-stack web application that helps customers quickly find the nearest pharmacy stocking their desired medication.
 
-I worked on the search feature and the home page to ensure that customers could search based on medication, pharmacy, or medication type.
-
+I worked on the search feature and the home page so customers could search based on medication, pharmacy, or medication type.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">

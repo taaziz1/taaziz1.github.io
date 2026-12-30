@@ -7,9 +7,10 @@ importance: 3
 ---
 
 **scrabble-bot** is a computer Scrabble player based on the [GADDAG](https://en.wikipedia.org/wiki/GADDAG), written entirely in Python. The program includes:
+
 - The game of Scrabble recreated in Python
 - A CLI to play full games of Scrabble
-    - Where you can pit computers against each other or challenge them yourself
+  - Where you can pit computers against each other or challenge them yourself
 - An object-oriented Pythonic implementation of the GADDAG data structure
 - Move generation, validation, and evaluation algorithms based on [A Faster Move Generation Algorithm](https://ericsink.com/downloads/faster-scrabble-gordon.pdf)
 
@@ -22,4 +23,4 @@ importance: 3
     The CLI.
 </div>
 
-My work was on: the GADDAG implementation; move gen, validation, and eval algorithms; and the CLI.   
+My work was on: the GADDAG implementation; move gen, validation, and eval algorithms; and the CLI.
